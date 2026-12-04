@@ -1,48 +1,48 @@
 {
-  "last_run_at": "2026-12-04T08:44:47.343587+00:00",
-  "last_successful_run_at": "2026-12-04T08:44:47.343587+00:00",
+  "last_run_at": "2026-12-04T18:03:38.042597+00:00",
+  "last_successful_run_at": "2026-12-04T18:03:38.042597+00:00",
   "healthy": true,
   "sources": {
     "Hacker News": {
       "ok": true,
       "count": 12,
-      "last_success_at": "2026-12-04T08:44:47.343587+00:00",
+      "last_success_at": "2026-12-04T18:03:38.042597+00:00",
       "optional": false
     },
     "GitHub Trending": {
       "ok": true,
       "count": 8,
-      "last_success_at": "2026-12-04T08:44:47.343587+00:00",
+      "last_success_at": "2026-12-04T18:03:38.042597+00:00",
       "optional": false
     },
     "TechCrunch AI": {
       "ok": true,
       "count": 5,
-      "last_success_at": "2026-12-04T08:44:47.343587+00:00",
+      "last_success_at": "2026-12-04T18:03:38.042597+00:00",
       "optional": false
     },
     "DCInside": {
       "ok": true,
       "count": 10,
-      "last_success_at": "2026-12-04T08:44:47.343587+00:00",
+      "last_success_at": "2026-12-04T18:03:38.042597+00:00",
       "optional": true
     },
     "Reddit AI": {
       "ok": true,
-      "count": 6,
-      "last_success_at": "2026-12-04T08:44:47.343587+00:00",
+      "count": 5,
+      "last_success_at": "2026-12-04T18:03:38.042597+00:00",
       "optional": true
     },
     "Polymarket AI": {
       "ok": true,
       "count": 4,
-      "last_success_at": "2026-12-04T08:44:47.343587+00:00",
+      "last_success_at": "2026-12-04T18:03:38.042597+00:00",
       "optional": true
     }
   },
-  "new_items": 24,
-  "summaries_completed": 15,
-  "quality_rejected": 9,
+  "new_items": 29,
+  "summaries_completed": 22,
+  "quality_rejected": 7,
   "summaries_pending": 0,
   "feed_count": 80
 }
